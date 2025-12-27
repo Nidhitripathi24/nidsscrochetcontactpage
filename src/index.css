@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap');
+
+@theme {
+  /* This is a very light, soft petal pink */
+  --color-crochet-bg: #FFF5F7; 
+  --color-crochet-pink: #FF6B9C;
+  --color-crochet-dark: #2D1B4E;
+  --font-cursive: "Pacifico", cursive;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: var(--color-crochet-bg);
+  margin: 0;
+}
+
+h1, h2, .font-cursive {
+  font-family: var(--font-cursive);
+}
